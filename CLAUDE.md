@@ -34,9 +34,7 @@ docker run --rm -p 8080:80 lukadimnik-website  # serves at http://localhost:8080
 
 ## Commits
 
-- Use Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, etc.) — semantic-release uses these to drive automatic versioning.
-- Keep commits small and logical — one concern per commit.
-- Never add Claude as a co-author in commit messages.
+- semantic-release reads Conventional Commits to version releases; see `.releaserc.json`.
 
 ## CI / releases
 
